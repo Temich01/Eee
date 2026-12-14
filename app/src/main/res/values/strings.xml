@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Neon Apex</string>
+    <string name="tagline_shaders">OPENGL ES ШЕЙДЕР-ДВИЖОК</string>
+    <string name="btn_race">В ГОНКУ</string>
+    <string name="btn_garage">ГАРАЖ</string>
+    <string name="btn_shaders">ШЕЙДЕРЫ</string>
+    <string name="btn_settings">ОПЦИИ</string>
+    <string name="btn_back">НАЗАД</string>
+    <string name="btn_resume">ПРОДОЛЖИТЬ</string>
+    <string name="btn_restart">ЗАНОВО</string>
+    <string name="btn_menu">В МЕНЮ</string>
+    <string name="hud_kmh">КМ/Ч</string>
+    <string name="hud_nitro">НИТРО</string>
+    <string name="hud_score">СЧЁТ</string>
+    <string name="hud_best">РЕКОРД</string>
+    <string name="hud_distance">ДИСТАНЦИЯ</string>
+    <string name="hud_near_miss">ОПАСНЫЙ ОБГОН!</string>
+    <string name="hud_boost_pad">ТУРБО-УСКОРЕНИЕ!</string>
+    <string name="hud_shield">ЭНЕРГОЩИТ!</string>
+    <string name="game_over_title">ЗАЕЗД ОКОНЧЕН</string>
+    <string name="pause_title">ПАУЗА</string>
+    <string name="garage_title">ГАРАЖ И ТРАССА</string>
+    <string name="shader_lab_title">ЛАБОРАТОРИЯ ШЕЙДЕРОВ</string>
+    <string name="settings_title">НАСТРОЙКИ</string>
+</resources>

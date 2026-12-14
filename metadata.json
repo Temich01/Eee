@@ -1,0 +1,6 @@
+{
+  "name": "Neon Apex",
+  "description": "Аркадные гонки с реальными OpenGL ES шейдерами, мокрым асфальтом, неоновым свечением и нитро.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
